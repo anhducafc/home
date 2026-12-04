@@ -134,6 +134,8 @@ td.r,th.r{text-align:right}
 .coach{background:#fff;border-left:3px solid var(--dawn);border-radius:0 10px 10px 0;padding:12px 14px;font-size:14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
 .coach b{display:block;font-size:12px;margin-bottom:2px;color:var(--ink-soft)}
 .coach .en{color:var(--ink-soft);font-size:13px;margin-top:4px}
+.coach .form{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--ink-soft)}
+.coach .form b{display:inline;font-size:12px;margin-right:6px;color:var(--ink)}
 .note{font-size:12px;color:var(--ink-soft)}
 .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .card p{margin:4px 0 0;font-size:14px}
@@ -431,7 +433,7 @@ function renderTab(r){
       </div>
       ${yearBlock(r)}${edBlock(r)}${dist}${perks}${entry}
       <div><h3>Đáng biết <small>· Good to know</small></h3><ul class="facts">${r.facts.map(f=>`<li>${f}</li>`).join('')}${(r.editions&&r.editions[String(year)]&&r.editions[String(year)].article)?(a=>`<li class=\"art\"><b>Bài nổi bật ${year}:</b> <a href=\"${a.url}\" target=\"_blank\" rel=\"noopener\">${esc(a.title)}</a> <span class=\"note\">· ${esc(a.source)}</span></li>`)(r.editions[String(year)].article):''}</ul></div>
-      <div class="coach"><b>Góc HLV · Coach's take</b>${r.coach[0]}<div class="en" lang="en">${r.coach[1]}</div></div>`;
+      <div class="coach"><b>Góc HLV · Coach's take</b>${r.coach[0]}<div class="en" lang="en">${r.coach[1]}</div>${DATA.form?`<div class="form"><b>Phong độ ${esc(DATA.form.date.split('-').reverse().join('/'))}</b>${esc(DATA.form.vi)}</div>`:''}</div>`;
   }
   if(tab==='trip'){
     const t=r.travel, o=ORIGINS[originKey];

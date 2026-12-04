@@ -1,6 +1,6 @@
 {
  "_readme": "Dữ liệu bản đồ Majors. Mỗi năm chỉ cần sửa: dates (nếu lịch chính thức khác quy tắc), records/meta. Quy tắc ngày (rule) tự tính cho mọi năm: month 1..12, weekday 0=CN..6=T7, nth = tuần thứ mấy trong tháng (1..4, -1 = cuối), startOffset/endOffset = số ngày trước/sau ngày neo (bỏ trống = 1 ngày). Dữ liệu chỉ giữ 3 năm trước + 1 năm sau năm hiện tại (back/forward trong yearRange). Năm đã qua: ghi ngày thực tế vào dates; yearNotes = ghi chú theo năm; majorSince = năm bắt đầu là Major; article = 1 bài nổi bật hiện trong \"Đáng biết\".",
- "updated": "2026-11-20",
+ "updated": "2026-12-04",
  "origins": {
   "SGN": {
    "name": "TP. Hồ Chí Minh",
@@ -109,8 +109,8 @@
     "Vé thường bán hết trong vài tuần"
    ],
    "coach": [
-    "Địa hình nhiều bậc thang — bài kiểm tra sức xuống dốc rất tốt.",
-    "Stair-heavy course — a real downhill-durability test."
+    "Bậc thang và xuống dốc dài, đúng điểm gãy ở km 70 VMM. Chỉ đăng ký UTA100 sau 8 tuần tập bậc thang và squat chậm pha hạ.",
+    "Stairs and long descents, exactly what broke at VMM km 70. Do 8 weeks of stairs and eccentric work first."
    ],
    "travel": {
     "flight": {
@@ -136,7 +136,9 @@
      "highUSD": 2600
     }
    },
-   "yearNotes": {},
+   "yearNotes": {
+    "2027": "13–16/5/2027. Năm 2027 UTA vẫn giữ 210 suất thẳng vào Finals, trong khi các Major khác chỉ còn 60."
+   },
    "majorSince": 2025,
    "editions": {
     "2023": {
@@ -296,8 +298,8 @@
     "Thung lũng nói tiếng Aranese, văn hoá riêng"
    ],
    "coach": [
-    "D+/km gần gấp đôi VMM — chỉ nên tính sau khi đã về đích 100K.",
-    "Vert density near double VMM — a target after a 100K finish."
+    "Mật độ D+ gần gấp đôi VMM. Chỉ nên tính sau khi bạn về đích một 100K núi (DLUT 3/2027 là bước đệm).",
+    "Vert density near double VMM: only after a mountain 100K finish (DLUT first)."
    ],
    "travel": {
     "flight": {
@@ -323,7 +325,9 @@
      "highUSD": 4000
     }
    },
-   "yearNotes": {},
+   "yearNotes": {
+    "2027": "Vẫn là Major 2027; ngày chưa công bố (tính theo quy tắc)."
+   },
    "editions": {
     "2023": {
      "rows": [
@@ -427,6 +431,10 @@
     "2025": [
      "2025-08-25",
      "2025-08-31"
+    ],
+    "2027": [
+     "2027-08-22",
+     "2027-08-28"
     ]
    },
    "meta": [
@@ -469,8 +477,8 @@
     "Danh hiệu UTMB World Series trao tại 3 cự ly này"
    ],
    "coach": [
-    "CCC (100 km) là cự ly hợp lý nhất để đặt mục tiêu dài hạn.",
-    "CCC is the natural long-term target."
+    "Lộ trình CCC: về đích DLUT, rồi một Major châu Á (Chiang Mai), rồi vào lottery CCC 2028. Tốc độ đường bằng không phải điểm nghẽn; sức xuống dốc mới là.",
+    "Path to CCC: finish DLUT → an Asian Major → CCC lottery 2028. Downhill durability, not speed, is the limiter."
    ],
    "travel": {
     "flight": {
@@ -497,7 +505,7 @@
     }
    },
    "yearNotes": {
-    "2027": "Chưa công bố. UCI Super Mondiaux 24/8–5/9/2027 trùng tuần UTMB nên có thể lùi/lệch 1 tuần."
+    "2027": "Tuần race 22–28/8/2027 (sớm hơn thường lệ vì Giải xe đạp thế giới UCI): UTMB và CCC xuất phát thứ Tư 25/8, OCC thứ Bảy 28/8. Đặt suất charity mở 12/2026; đăng ký mọi cự ly mở 1/2027."
    },
    "editions": {
     "2023": {
@@ -652,8 +660,8 @@
     "Người về đích nhận gấp đôi Running Stones"
    ],
    "coach": [
-    "Độ cao ~2.000 m+ — tới sớm 3–5 ngày để thích nghi.",
-    "Altitude ~2,000 m+ — arrive 3–5 days early."
+    "Độ cao ~2.000 m+. Với form hiện tại, phần chạy được không đáng lo; cần thêm khối lượng leo dốc và tới sớm 3–5 ngày.",
+    "Altitude ~2,000 m+: runnable parts suit you; build climbing volume and arrive 3–5 days early."
    ],
    "travel": {
     "flight": {
@@ -679,7 +687,9 @@
      "highUSD": 4800
     }
    },
-   "yearNotes": {},
+   "yearNotes": {
+    "2027": "Vẫn là Major 2027; ngày chưa công bố (tính theo quy tắc)."
+   },
    "majorSince": 2025,
    "editions": {
     "2023": {
@@ -768,7 +778,7 @@
    },
    "dates": {
     "2026": [
-     "2026-11-28",
+     "2026-11-27",
      "2026-12-06"
     ],
     "2023": [
@@ -824,8 +834,8 @@
     "Top 10 mỗi cự ly chính có suất thẳng vào UTMB Finals"
    ],
    "coach": [
-    "Địa hình và khí hậu gần Sapa nhất — lựa chọn tự nhiên để phục thù VMM.",
-    "Closest to Sapa in terrain and climate — the natural VMM redemption race."
+    "Gần Sapa nhất về địa hình và khí hậu, chỗ hợp lý để phục thù VMM. Dùng DLUT 3/2027 làm bài kiểm tra, rồi đặt Chiang Mai 100K tháng 12/2027 làm A-race trail.",
+    "Closest to Sapa: use DLUT as the test, then make Chiang Mai 100K (Dec 2027) the trail A-race."
    ],
    "travel": {
     "flight": {
@@ -852,7 +862,8 @@
     }
    },
    "yearNotes": {
-    "2027": "Chưa công bố trên lịch UTMB World Series."
+    "2027": "Vẫn là một trong 6 Major 2027; ngày chưa công bố (tính theo quy tắc).",
+    "2026": "27/11–6/12/2026, hai cuối tuần: Doi Inthanon rồi PAO Park ở trung tâm Chiang Mai (cuối tuần 4–6/12 đang diễn ra). Major cuối cùng của mùa 2026."
    },
    "editions": {
     "2023": {
@@ -964,8 +975,8 @@
     "Hậu cần tốt nhất trong các Major"
    ],
    "coach": [
-    "Course nhanh, gần VN, lệch 2 múi giờ — Major dễ tiếp cận nhất.",
-    "Fast, close, only 2 h jet lag — the most accessible Major."
+    "3/2027 quá sát HCMC (17/1) để PR lần nữa. Nhắm 2028: course nhanh, có thể đặt sub-3:20 nếu giữ nền 80–90 km/tuần và kéo ngưỡng về ~4:25.",
+    "Too close to HCMC for 2027. Aim for 2028: sub-3:20 is realistic if threshold moves to ~4:25."
    ],
    "travel": {
     "flight": {
@@ -1130,8 +1141,8 @@
     "Course không đủ điều kiện công nhận WR"
    ],
    "coach": [
-    "Chuẩn BQ là mục tiêu nhiều năm từ PR 3:30–3:45.",
-    "BQ is a multi-year goal from a 3:30–3:45 PR."
+    "Từ mốc 3:25 tới chuẩn BQ (năm 2027 còn phải nhanh hơn chuẩn 5 phút 17 giây) vẫn là khoảng cách lớn. Đây là mục tiêu 2–3 năm, đi qua Berlin hoặc Chicago.",
+    "From 3:25 to a BQ that beats the 2027 margin is still a big gap: a 2–3 year goal via Berlin or Chicago."
    ],
    "travel": {
     "flight": {
@@ -1294,8 +1305,8 @@
     "Sawe 1:59:30 (2026): lần đầu marathon dưới 2 giờ theo luật thi đấu"
    ],
    "coach": [
-    "Ballot rất khó — charity/tour là đường thực tế.",
-    "Ballot odds are tiny — charity/tour is the realistic route."
+    "Ballot rất khó. Nếu đi charity hoặc tour, đông người và nhiều khúc cua ở đầu race nên kỳ vọng ~3:25–3:30, không phải ngày PR.",
+    "Ballot is a long shot; via charity/tour expect ~3:25–3:30 given congestion."
    ],
    "travel": {
     "flight": {
@@ -1462,8 +1473,8 @@
     "Cũng tổ chức AbbottWMM Age Group World Championships"
    ],
    "coach": [
-    "Cơ hội lấy sao Major sớm nhất về thủ tục.",
-    "The easiest Major star to secure."
+    "23/5/2027 là mùa đông Nam Phi, trời mát nhưng course có dốc nhẹ. Mục tiêu ~3:30 hợp form hiện tại; đây là sao Major dễ lấy nhất.",
+    "Cool May weather, gently rolling: ~3:30 fits current form; the easiest Major star."
    ],
    "travel": {
     "flight": {
@@ -1490,7 +1501,7 @@
     }
    },
    "yearNotes": {
-    "2026": "Chuyển từ tháng 10 sang tháng 5.",
+    "2026": "Chuyển từ tháng 10 sang tháng 5 và vượt vòng đánh giá cuối; được xác nhận là Major thứ 8 vào 6/2026.",
     "2027": "Cột mốc: giải Major đầu tiên tại châu Phi. Lottery đã đóng; còn suất charity và tour."
    },
    "majorSince": 2027,
@@ -1623,8 +1634,8 @@
     "Kỷ lục giải nam 2:04:42 của Gobena (2026)"
    ],
    "coach": [
-    "Mát nhưng có dốc — không phải course PR.",
-    "Cool, but too hilly to be a PR course."
+    "Dốc và cầu Harbour: tính chậm hơn PR 3–5 phút. Nếu đăng ký, thêm 2 buổi dốc/tuần trong 8 tuần trước race.",
+    "Hills and the Harbour Bridge: plan 3–5 min slower than PR; add 2 hill sessions/week."
    ],
    "travel": {
     "flight": {
@@ -1789,8 +1800,8 @@
     "Cuối tháng 9 thường 10–18°C"
    ],
    "coach": [
-    "Course PR số 1 thế giới — nếu muốn phá 3:30 ở Major, đây là nơi.",
-    "The #1 PR course — the Major for breaking 3:30."
+    "Course PR tốt nhất để biến 3:25 thành 3:15–3:18 sau một chu kỳ 16 tuần. Nếu trúng lottery 2027, đây nên là A-race road của năm.",
+    "Best course to turn 3:25 into 3:15–3:18 after a 16-week block; make it the 2027 road A-race if you got in."
    ],
    "travel": {
     "flight": {
@@ -1818,7 +1829,7 @@
    },
    "yearNotes": {
     "2023": "Tigst Assefa phá kỷ lục thế giới nữ 2:11:53.",
-    "2027": "Lottery mở đến hết 12/11/2026, kết quả dự kiến công bố 3/12/2026."
+    "2027": "Kết quả lottery đã gửi email ngày 3/12/2026; phí trừ từ 4/12. Trượt lottery thì còn suất charity và tour."
    },
    "editions": {
     "2023": {
@@ -1952,8 +1963,8 @@
     "Cao ốc gây nhiễu GPS — chạy theo nhịp tim/cảm giác"
    ],
    "coach": [
-    "Course PR tuyệt vời; bám vạch xanh, đừng tin pace GPS.",
-    "Great PR course; follow the blue line, not GPS pace."
+    "Phẳng như Berlin. Từ ngưỡng ~4:35 hiện tại, kéo được về ~4:25 thì sub-3:20 khả thi. Bám vạch xanh, chạy theo nhịp tim thay vì GPS.",
+    "Flat; sub-3:20 if threshold reaches ~4:25. Follow the blue line, race by HR not GPS."
    ],
    "travel": {
     "flight": {
@@ -2121,8 +2132,8 @@
     "Cầu Queensboro ~km 25 là đoạn khó nhất"
    ],
    "coach": [
-    "Đi để trải nghiệm, không để PR.",
-    "Run it for the experience, not a PR."
+    "5 cây cầu và Central Park: tính chậm hơn PR 5–8 phút. Đi để tận hưởng, đừng đặt mục tiêu thời gian.",
+    "Five bridges plus Central Park: 5–8 min slower than PR. Go for the experience."
    ],
    "travel": {
     "flight": {
@@ -2273,8 +2284,8 @@
     "Nếu được duyệt sẽ mở đường cho huy chương Nine Star"
    ],
    "coach": [
-    "Gần, phẳng, mát — giải PR dự phòng tốt.",
-    "Close, flat, cool — a solid backup PR option."
+    "Phẳng, mát, gần nhà: lựa chọn tốt cho lần PR tiếp theo vào 12/2027 sau mùa trail. Nếu được duyệt thành Major, bạn có thêm một ngôi sao.",
+    "Flat, cool, close: a good Dec 2027 PR race after the trail season; a star if it becomes a Major."
    ],
    "travel": {
     "flight": {
@@ -2302,7 +2313,8 @@
    },
    "yearNotes": {
     "2025": "Qua vòng đánh giá ứng viên Abbott WMM năm 2025.",
-    "2027": "Chưa công bố; ngày tính theo quy tắc."
+    "2027": "Chưa công bố; ngày tính theo quy tắc.",
+    "2026": "6/12/2026 (xuất phát 7:00 tại Bến Thượng Hải) là vòng đánh giá cuối cùng. Nếu đạt, Thượng Hải thành Major thứ 9 từ 2027; chưa có ngày công bố quyết định. Chạy giải năm 2026 không được tính sao."
    },
    "editions": {
     "2023": {
@@ -2422,8 +2434,8 @@
     "Số liệu D+ và quãng đường chính xác cần xem trang chính thức của giải"
    ],
    "coach": [
-    "Đầu năm lạnh, nhiều đoạn bậc thang kéo dài — tập xuống dốc và bậc cao.",
-    "Cool, dry weather but relentless stairs and short punchy climbs."
+    "21–24/1/2027 chỉ 1 tuần sau HCMC: bỏ năm nay. Năm 2028 rất hợp vì nhiều đoạn chạy được tận dụng tốc độ đường bằng của bạn.",
+    "One week after HCMC: skip 2027. Strong 2028 option as much of it is runnable."
    ],
    "travel": {
     "flight": {
@@ -2517,8 +2529,8 @@
     "Mỗi cự ly giới hạn khoảng 1.200 VĐV"
    ],
    "coach": [
-    "Course chạy nhanh, ít D+ — giải rất hợp để săn PR 100K.",
-    "Fast desert singletrack: ideal for a 100K PR attempt."
+    "Ít D+, chạy được: tốc độ đường bằng (ngưỡng ~4:35) là lợi thế lớn, đây là 100K hợp form bạn nhất trong WTM. 13–14/2/2027 chỉ hợp nếu bỏ DLUT.",
+    "Low vert and runnable: your road speed is a big edge. Best-fit WTM 100K; only in 2027 if you skip DLUT."
    ],
    "travel": {
     "flight": {
@@ -2621,8 +2633,8 @@
     "Ngày 2027: Finishers ghi 23–27/2, Ahotu ghi 24–27/2 — kiểm tra trang giải"
    ],
    "coach": [
-    "Chạy từ Bắc xuống Nam đảo: nhiều đoạn kỹ thuật xuống dốc đá núi lửa.",
-    "Technical volcanic descents and long exposed climbs under strong sun."
+    "Xuống dốc đá núi lửa dài và nắng gắt. Ưu tiên sau khi quads đã qua được một 100K trọn vẹn.",
+    "Long volcanic descents in strong sun: after your quads have proven a full 100K."
    ],
    "travel": {
     "flight": {
@@ -2727,8 +2739,8 @@
     "Đợt đăng ký giải 2027 đóng ngày 15/11/2026; kết quả bốc thăm 1/12/2026"
    ],
    "coach": [
-    "Nhiều đoạn kỹ thuật, đêm lạnh — chuẩn bị đồ giữ ấm và chạy đêm tốt.",
-    "Technical night sections with big temperature swings — pack warm layers."
+    "Giải bạn muốn chạy. Về đích DLUT 100K sẽ làm hồ sơ mạnh hơn. 23–25/4/2027 chỉ cách DLUT 4 tuần nên nhắm 2028, dành cả mùa xuân cho chạy đêm và đồ giữ ấm.",
+    "Your dream race: a DLUT finish strengthens the application. Too close to DLUT in 2027, so target 2028."
    ],
    "travel": {
     "flight": {
@@ -2833,8 +2845,8 @@
     "Ngày 2026 ghi theo Ahotu (25/4); Finishers ghi 2027 là 24–25/4"
    ],
    "coach": [
-    "Đảo nhiều bậc thang đá dốc — quads và đầu gối cần sẵn sàng.",
-    "Steep stone stairs everywhere: prepare your quads."
+    "Bậc đá dốc khắp đảo, giống UTA. Phải có khối lượng tập bậc thang trước khi nghĩ tới.",
+    "Steep stone stairs, like UTA: build stair volume first."
    ],
    "travel": {
     "flight": {
@@ -2921,8 +2933,8 @@
     "Cự ly 160 km, D+ cần kiểm tra trang giải"
    ],
    "coach": [
-    "Course chạy được nhiều — chiến thuật nhịp đều và ăn đều quan trọng hơn kỹ thuật.",
-    "Runnable course: pacing and fueling matter more than technique."
+    "Course chạy được, cần nhịp đều: hợp form đường bằng. Đây là cách nhẹ nhàng nhất để làm quen 100 dặm.",
+    "Runnable and steady: suits your road form; the gentlest intro to 100 miles."
    ],
    "travel": {
     "flight": {
@@ -3025,8 +3037,8 @@
     "Nhiều cự ly từ 1 km đến 134 km, có cự ly thiếu nhi"
    ],
    "coach": [
-    "Kết hợp dốc dài và địa hình ướt — giày bám tốt rất quan trọng.",
-    "Mixed long climbs and wet terrain: grippy shoes help."
+    "Dốc dài và đường ướt: giày bám tốt là bắt buộc. Hợp làm giải sau mùa road.",
+    "Long climbs on wet ground: grippy shoes; good post-road-season target."
    ],
    "travel": {
     "flight": {
@@ -3135,8 +3147,8 @@
     "Ngày 2027 chưa công bố (Finishers ghi giữa tháng 9) — tính theo quy tắc, ghi “lịch dự kiến”"
    ],
    "coach": [
-    "Giải nhà — dốc đứng nhiều bậc; tập dốc nhiều và chuẩn bị mưa/sương.",
-    "Home race: steep stair-like climbs, fog and rain likely."
+    "Giải nhà, nơi bạn DNF ở km 70. Lần sau đặt mục tiêu về đích: chạy chậm hơn ~10% ở nửa đầu, tập 6–8 tuần xuống dốc kỹ thuật, ăn đều từ giờ đầu.",
+    "Home race and the km 70 DNF: next time go ~10% slower early, add 6–8 weeks of technical descents, fuel from hour one."
    ],
    "travel": {
     "flight": {
@@ -3240,8 +3252,8 @@
     "Phí 2026: từ ~A$828 (ưu tiên) đến A$1.104 (đăng ký muộn)"
    ],
    "coach": [
-    "Đường mòn đi bộ không thiết kế cho chạy — nhiều đoạn kỹ thuật, tập đá và dốc đứng.",
-    "A hiking trail, not a race course: technical and remote."
+    "Đường mòn hẻo lánh và nhiều đoạn kỹ thuật. Để sau khi có 2 lần về đích 100K.",
+    "Remote and technical: after two 100K finishes."
    ],
    "travel": {
     "flight": {
@@ -3350,8 +3362,8 @@
     "Ngày 2027 chưa công bố — tính theo quy tắc, ghi “lịch dự kiến”"
    ],
    "coach": [
-    "Gió lớn và dốc đá — chuẩn bị áo gió, và đừng xem thường nắng.",
-    "Strong wind and rocky climbs; pack a windproof layer."
+    "Gió mạnh và dốc đá. Chọn 100K thay vì 100 dặm, sau khi có 2 lần về đích 100K.",
+    "Wind and rocky climbs: pick the 100K, after two 100K finishes."
    ],
    "travel": {
     "flight": {
@@ -3380,7 +3392,32 @@
    "years": [
     2026,
     2027
-   ]
+   ],
+   "editions": {
+    "2026": {
+     "rows": [
+      [
+       "100 mile",
+       "Aleksei Tolstenko (AIN) 21:32:48",
+       "Careth Arnold (USA) 23:53:08"
+      ],
+      [
+       "100 km",
+       "David Sinclair (USA) 10:01:09",
+       "Abby Hall (USA) 12:14:26"
+      ]
+     ],
+     "rec": [
+      "Careth Arnold lập kỷ lục course nữ 100 mile, nhanh hơn kỷ lục cũ (24:40:58) 47 phút 50 giây và về thứ 3 chung cuộc."
+     ],
+     "note": "Tolstenko thắng 100 mile lần thứ 3. Đây là chặng cuối của World Trail Majors 2026.",
+     "article": {
+      "title": "Tolstenko and Arnold outrun locals in Ultra-Trail Cape Town 100-miler",
+      "source": "TimesLIVE",
+      "url": "https://www.timeslive.co.za/sport/2026-11-24-tolstenko-and-arnold-outrun-locals-in-ultra-trail-cape-town-100-miler/"
+     }
+    }
+   }
   },
   {
    "id": "wildstrubel",
@@ -3466,8 +3503,8 @@
     "Wild 110 xuất phát 23:00 thứ Sáu 10/9/2027 (theo trang giải)"
    ],
    "coach": [
-    "Đêm lạnh trên cao, chạm đèo ~2.800 m — tập chạy đêm và chịu lạnh.",
-    "Cold nights at altitude, passes up to ~2,800 m."
+    "Wild 110 xuất phát 23:00 và lên tới ~2.800 m. Chỉ hợp sau khi bạn chạy đêm ổn ở DLUT; chưa nên chọn năm 2027.",
+    "Wild 110 starts at 23:00 and climbs to ~2,800 m: only after a solid night race at DLUT."
    ],
    "travel": {
     "flight": {
@@ -3577,8 +3614,8 @@
     "Ngày 100K năm 2027: 24/4"
    ],
    "coach": [
-    "Nóng và nhiều hẻm sâu — tập lên xuống dốc nhiều lần và chịu nhiệt.",
-    "Deep canyons and heat: train repeated up-down efforts."
+    "Nóng và lên xuống hẻm lặp lại, rất giống bài toán km 70 VMM. 22–25/4/2027 chỉ cách DLUT 4 tuần nên quá sát; hãy để 2028.",
+    "Heat plus repeated canyon climbs mirror VMM km 70; four weeks after DLUT is too close, so aim for 2028."
    ],
    "travel": {
     "flight": {
@@ -3617,5 +3654,10 @@
  "yearRange": {
   "back": 3,
   "forward": 1
+ },
+ "form": {
+  "date": "2026-12-04",
+  "vi": "VO2max 56 · ngưỡng thực tế ~4:35/km (4×3 km ngày 3/12) · FM ước tính ~3:28 · ~90 km/tuần. Trail: DNF VMM 100K ở km 70 (9/2026). Mục tiêu gần: Hải Phòng 27/12 (sub-3:30), HCMC 17/1/2027 (3:25), DLUT 3/2027.",
+  "en": "VO2max 56 · real threshold ~4:35/km · marathon estimate ~3:28 · ~90 km/week. Trail: VMM 100K DNF at km 70. Next: Hai Phong 27 Dec (sub-3:30), HCMC 17 Jan 2027 (3:25), DLUT Mar 2027."
  }
 }
