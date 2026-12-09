@@ -1,6 +1,6 @@
 {
  "_readme": "Dữ liệu bản đồ Majors. Mỗi năm chỉ cần sửa: dates (nếu lịch chính thức khác quy tắc), records/meta. Quy tắc ngày (rule) tự tính cho mọi năm: month 1..12, weekday 0=CN..6=T7, nth = tuần thứ mấy trong tháng (1..4, -1 = cuối), startOffset/endOffset = số ngày trước/sau ngày neo (bỏ trống = 1 ngày). Dữ liệu chỉ giữ 3 năm trước + 1 năm sau năm hiện tại (back/forward trong yearRange). Năm đã qua: ghi ngày thực tế vào dates; yearNotes = ghi chú theo năm; majorSince = năm bắt đầu là Major; article = 1 bài nổi bật hiện trong \"Đáng biết\".",
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "origins": {
   "SGN": {
    "name": "TP. Hồ Chí Minh",
@@ -863,7 +863,7 @@
    },
    "yearNotes": {
     "2027": "Vẫn là một trong 6 Major 2027; ngày chưa công bố (tính theo quy tắc).",
-    "2026": "27/11–6/12/2026, hai cuối tuần: Doi Inthanon rồi PAO Park ở trung tâm Chiang Mai (cuối tuần 4–6/12 đang diễn ra). Major cuối cùng của mùa 2026."
+    "2026": "27/11–6/12/2026, hai cuối tuần: Doi Inthanon rồi PAO Park ở trung tâm Chiang Mai. Major cuối cùng của mùa 2026; top 10 Elephant 100 nhận suất CCC."
    },
    "editions": {
     "2023": {
@@ -909,6 +909,26 @@
       "title": "HOKA Chiang Mai Thailand by UTMB 2025 concludes historic dual-weekend edition",
       "source": "RRM",
       "url": "https://rrm.com/2025/news/icarussports-hoka-chiang-mai-thailand-by-utmb-2025-concludes-historic-dual-weekend-edition-10000-runners/"
+     }
+    },
+    "2026": {
+     "rows": [
+      [
+       "Chiang Dao 160",
+       "Siran Duoji (CHN) 19:32:09",
+       "Li Ying (CHN) 24:12:17"
+      ],
+      [
+       "Elephant 100",
+       "Miguel Arsénio (POR) 8:44:53",
+       "Hà Thị Hậu (VIE) 10:28:30"
+      ]
+     ],
+     "note": "Hai cuối tuần (Doi Inthanon rồi PAO Park). Hà Thị Hậu của Việt Nam thắng Elephant 100 năm thứ hai liên tiếp, hơn người về nhì hơn 1 giờ và đứng thứ 10 chung cuộc; Arsénio cũng bảo vệ ngôi vô địch 100K. Nữ 160 phân định sau màn bám đuổi suốt đêm giữa Li Ying và Fu Huarong.",
+     "article": {
+      "title": "HOKA Chiang Mai Thailand by UTMB 2026 Results & Winners",
+      "source": "Fat Marathoner",
+      "url": "https://fatmarathoner.com/hoka-chiang-mai-thailand-by-utmb-2026-results/"
      }
     }
    }
@@ -2284,8 +2304,8 @@
     "Nếu được duyệt sẽ mở đường cho huy chương Nine Star"
    ],
    "coach": [
-    "Phẳng, mát, gần nhà: lựa chọn tốt cho lần PR tiếp theo vào 12/2027 sau mùa trail. Nếu được duyệt thành Major, bạn có thêm một ngôi sao.",
-    "Flat, cool, close: a good Dec 2027 PR race after the trail season; a star if it becomes a Major."
+    "Phẳng và gần nhà, nhưng năm 2026 nóng 27°C, ẩm 95%, nên đừng mặc định là mát. Chỉ chọn làm giải PR 12/2027 nếu tập quen chạy nóng; được duyệt Major thì có thêm một sao.",
+    "Flat and close, but 2026 hit 27°C and 95% humidity, so don't assume cool. A Dec 2027 PR pick only with heat prep; a star if it becomes a Major."
    ],
    "travel": {
     "flight": {
@@ -2314,7 +2334,7 @@
    "yearNotes": {
     "2025": "Qua vòng đánh giá ứng viên Abbott WMM năm 2025.",
     "2027": "Chưa công bố; ngày tính theo quy tắc.",
-    "2026": "6/12/2026 (xuất phát 7:00 tại Bến Thượng Hải) là vòng đánh giá cuối cùng. Nếu đạt, Thượng Hải thành Major thứ 9 từ 2027; chưa có ngày công bố quyết định. Chạy giải năm 2026 không được tính sao."
+    "2026": "6/12/2026 là vòng đánh giá cuối cùng. Abbott WMM chưa công bố ngày ra quyết định; nếu đạt, Thượng Hải thành Major thứ 9 từ 2027. Chạy giải năm 2026 không được tính sao."
    },
    "editions": {
     "2023": {
@@ -2364,6 +2384,21 @@
       "title": "Shanghai Marathon sets women’s record, confirms 2026 date",
       "source": "Meet in Shanghai",
       "url": "https://www.meet-in-shanghai.net/en/news/shanghai-marathon-sets-womens-record-confirms-2026-date-668872/"
+     }
+    },
+    "2026": {
+     "rows": [
+      [
+       "Marathon",
+       "Joshua Cheptegei (UGA) 2:07:00",
+       "Joyce Chepkemoi Tele (KEN) 2:22:09"
+      ]
+     ],
+     "note": "Trời nóng ẩm bất thường (19–27°C, độ ẩm tới 95%), BTC thêm trạm phun sương và đá lạnh. Cheptegei bứt sau km 30 để có chiến thắng marathon đầu tiên; nhà vô địch 2025 Brigid Kosgei bỏ cuộc ở km 21. Đây là vòng đánh giá cuối cùng để thành Major.",
+     "article": {
+      "title": "Shanghai Marathon 2026 Results: Cheptegei Earns First Win",
+      "source": "Marathon Handbook",
+      "url": "https://marathonhandbook.com/shanghai-marathon-2026-results-cheptegei/"
      }
     }
    }
@@ -3656,8 +3691,8 @@
   "forward": 1
  },
  "form": {
-  "date": "2026-12-04",
-  "vi": "VO2max 56 · ngưỡng thực tế ~4:35/km (4×3 km ngày 3/12) · FM ước tính ~3:28 · ~90 km/tuần. Trail: DNF VMM 100K ở km 70 (9/2026). Mục tiêu gần: Hải Phòng 27/12 (sub-3:30), HCMC 17/1/2027 (3:25), DLUT 3/2027.",
-  "en": "VO2max 56 · real threshold ~4:35/km · marathon estimate ~3:28 · ~90 km/week. Trail: VMM 100K DNF at km 70. Next: Hai Phong 27 Dec (sub-3:30), HCMC 17 Jan 2027 (3:25), DLUT Mar 2027."
+  "date": "2026-12-07",
+  "vi": "VO2max 56 · ngưỡng thực tế ~4:33–4:36/km, HR ~160 (4×3 km ngày 3/12, rep cuối 4:29) · FM ước tính ~3:27 · ~75–80 km/tuần (4 tuần: 59–77–83–76). Long run 29 km có 20 km ở 5:12/km, HR 148. Trail: DNF VMM 100K ở km 70 (9/2026). Mục tiêu gần: Hải Phòng 27/12 (sub-3:30), HCMC 17/1/2027 (3:25), DLUT 3/2027.",
+  "en": "VO2max 56 · real threshold ~4:33–4:36/km at HR ~160 · marathon estimate ~3:27 · ~75–80 km/week. Long run: 29 km incl. 20 km at 5:12/km, HR 148. Trail: VMM 100K DNF at km 70. Next: Hai Phong 27 Dec (sub-3:30), HCMC 17 Jan 2027 (3:25), DLUT Mar 2027."
  }
 }
