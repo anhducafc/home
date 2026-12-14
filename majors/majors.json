@@ -1,6 +1,6 @@
 {
  "_readme": "Dữ liệu bản đồ Majors. Mỗi năm chỉ cần sửa: dates (nếu lịch chính thức khác quy tắc), records/meta. Quy tắc ngày (rule) tự tính cho mọi năm: month 1..12, weekday 0=CN..6=T7, nth = tuần thứ mấy trong tháng (1..4, -1 = cuối), startOffset/endOffset = số ngày trước/sau ngày neo (bỏ trống = 1 ngày). Dữ liệu chỉ giữ 3 năm trước + 1 năm sau năm hiện tại (back/forward trong yearRange). Năm đã qua: ghi ngày thực tế vào dates; yearNotes = ghi chú theo năm; majorSince = năm bắt đầu là Major; article = 1 bài nổi bật hiện trong \"Đáng biết\".",
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "origins": {
   "SGN": {
    "name": "TP. Hồ Chí Minh",
@@ -109,8 +109,8 @@
     "Vé thường bán hết trong vài tuần"
    ],
    "coach": [
-    "Bậc thang và xuống dốc dài, đúng điểm gãy ở km 70 VMM. Chỉ đăng ký UTA100 sau 8 tuần tập bậc thang và squat chậm pha hạ.",
-    "Stairs and long descents, exactly what broke at VMM km 70. Do 8 weeks of stairs and eccentric work first."
+    "Bậc thang và xuống dốc dài là thử thách chính. Muốn tính UTA thì cần 8 tuần tập bậc thang và squat chậm pha hạ trước khi đăng ký.",
+    "Stairs and long descents are the crux: do 8 weeks of stair and slow eccentric work before entering."
    ],
    "travel": {
     "flight": {
@@ -298,8 +298,8 @@
     "Thung lũng nói tiếng Aranese, văn hoá riêng"
    ],
    "coach": [
-    "Mật độ D+ gần gấp đôi VMM. Chỉ nên tính sau khi bạn về đích một 100K núi (DLUT 3/2027 là bước đệm).",
-    "Vert density near double VMM: only after a mountain 100K finish (DLUT first)."
+    "Mật độ D+ rất cao. Để sau DLUT 3/2027: về đích tốt ở đó rồi mới tính Val d’Aran.",
+    "Very dense vert: revisit only after a strong DLUT finish in Mar 2027."
    ],
    "travel": {
     "flight": {
@@ -834,8 +834,8 @@
     "Top 10 mỗi cự ly chính có suất thẳng vào UTMB Finals"
    ],
    "coach": [
-    "Gần Sapa nhất về địa hình và khí hậu, chỗ hợp lý để phục thù VMM. Dùng DLUT 3/2027 làm bài kiểm tra, rồi đặt Chiang Mai 100K tháng 12/2027 làm A-race trail.",
-    "Closest to Sapa: use DLUT as the test, then make Chiang Mai 100K (Dec 2027) the trail A-race."
+    "Gần nhà, khí hậu và địa hình nhiệt đới quen thuộc. Dùng DLUT 3/2027 làm bài kiểm tra, rồi cân nhắc Chiang Mai 12/2027 làm giải trail chính của năm.",
+    "Close to home with familiar tropical terrain: use DLUT (Mar 2027) as the test, then consider Chiang Mai (Dec 2027) as the trail A-race."
    ],
    "travel": {
     "flight": {
@@ -995,8 +995,8 @@
     "Hậu cần tốt nhất trong các Major"
    ],
    "coach": [
-    "3/2027 quá sát HCMC (17/1) để PR lần nữa. Nhắm 2028: course nhanh, có thể đặt sub-3:20 nếu giữ nền 80–90 km/tuần và kéo ngưỡng về ~4:25.",
-    "Too close to HCMC for 2027. Aim for 2028: sub-3:20 is realistic if threshold moves to ~4:25."
+    "3/2027 quá sát HCMC (17/1) để PR lần nữa. Nhắm 2028: ngưỡng đã ~4:28/km; kéo về ~4:20 và giữ 80–90 km/tuần thì sub-3:20 khả thi.",
+    "Too close to HCMC for 2027. Aim for 2028: threshold is ~4:28 now; at ~4:20 with 80–90 km/week, sub-3:20 is realistic."
    ],
    "travel": {
     "flight": {
@@ -1983,8 +1983,8 @@
     "Cao ốc gây nhiễu GPS — chạy theo nhịp tim/cảm giác"
    ],
    "coach": [
-    "Phẳng như Berlin. Từ ngưỡng ~4:35 hiện tại, kéo được về ~4:25 thì sub-3:20 khả thi. Bám vạch xanh, chạy theo nhịp tim thay vì GPS.",
-    "Flat; sub-3:20 if threshold reaches ~4:25. Follow the blue line, race by HR not GPS."
+    "Phẳng như Berlin. Ngưỡng hiện ~4:28/km; kéo về ~4:20 thì sub-3:20 khả thi. Bám vạch xanh, chạy theo nhịp tim thay vì GPS.",
+    "Flat; threshold is ~4:28 now, sub-3:20 if it reaches ~4:20. Follow the blue line, race by HR not GPS."
    ],
    "travel": {
     "flight": {
@@ -2333,8 +2333,8 @@
    },
    "yearNotes": {
     "2025": "Qua vòng đánh giá ứng viên Abbott WMM năm 2025.",
-    "2027": "Chưa công bố; ngày tính theo quy tắc.",
-    "2026": "6/12/2026 là vòng đánh giá cuối cùng. Abbott WMM chưa công bố ngày ra quyết định; nếu đạt, Thượng Hải thành Major thứ 9 từ 2027. Chạy giải năm 2026 không được tính sao."
+    "2027": "Chưa công bố chính thức; nếu thành Major, giải 2027 dự kiến ngày 5/12/2027.",
+    "2026": "6/12/2026 là vòng đánh giá cuối cùng. Tính tới 14/12/2026 Abbott WMM chưa công bố kết quả; nếu đạt, Thượng Hải thành Major thứ 9 từ 2027. Chạy giải năm 2026 không được tính sao."
    },
    "editions": {
     "2023": {
@@ -2499,7 +2499,10 @@
    "years": [
     2026,
     2027
-   ]
+   ],
+   "yearNotes": {
+    "2027": "21–24/1/2027 đã xác nhận, mở màn mùa World Trail Majors 2027; cự ly chính xuất phát sáng 23/1."
+   }
   },
   {
    "id": "blackcanyon",
@@ -2564,8 +2567,8 @@
     "Mỗi cự ly giới hạn khoảng 1.200 VĐV"
    ],
    "coach": [
-    "Ít D+, chạy được: tốc độ đường bằng (ngưỡng ~4:35) là lợi thế lớn, đây là 100K hợp form bạn nhất trong WTM. 13–14/2/2027 chỉ hợp nếu bỏ DLUT.",
-    "Low vert and runnable: your road speed is a big edge. Best-fit WTM 100K; only in 2027 if you skip DLUT."
+    "Ít D+, nhiều đoạn chạy được: tốc độ đường bằng (ngưỡng ~4:28) là lợi thế lớn, giải WTM hợp form bạn nhất. 13–14/2/2027 chỉ hợp nếu bỏ DLUT.",
+    "Low vert and runnable: your road speed (threshold ~4:28) is a big edge; best-fit WTM race. 2027 only if you skip DLUT."
    ],
    "travel": {
     "flight": {
@@ -2668,8 +2671,8 @@
     "Ngày 2027: Finishers ghi 23–27/2, Ahotu ghi 24–27/2 — kiểm tra trang giải"
    ],
    "coach": [
-    "Xuống dốc đá núi lửa dài và nắng gắt. Ưu tiên sau khi quads đã qua được một 100K trọn vẹn.",
-    "Long volcanic descents in strong sun: after your quads have proven a full 100K."
+    "Xuống dốc đá núi lửa dài và nắng gắt. Để sau khi bạn đã có nền xuống dốc vững qua DLUT.",
+    "Long volcanic descents in strong sun: after DLUT has built solid downhill durability."
    ],
    "travel": {
     "flight": {
@@ -2774,7 +2777,7 @@
     "Đợt đăng ký giải 2027 đóng ngày 15/11/2026; kết quả bốc thăm 1/12/2026"
    ],
    "coach": [
-    "Giải bạn muốn chạy. Về đích DLUT 100K sẽ làm hồ sơ mạnh hơn. 23–25/4/2027 chỉ cách DLUT 4 tuần nên nhắm 2028, dành cả mùa xuân cho chạy đêm và đồ giữ ấm.",
+    "Giải bạn muốn chạy. Về đích DLUT sẽ làm hồ sơ mạnh hơn. 23–25/4/2027 chỉ cách DLUT 4 tuần nên nhắm 2028, dành cả mùa xuân cho chạy đêm và đồ giữ ấm.",
     "Your dream race: a DLUT finish strengthens the application. Too close to DLUT in 2027, so target 2028."
    ],
    "travel": {
@@ -3182,8 +3185,8 @@
     "Ngày 2027 chưa công bố (Finishers ghi giữa tháng 9) — tính theo quy tắc, ghi “lịch dự kiến”"
    ],
    "coach": [
-    "Giải nhà, nơi bạn DNF ở km 70. Lần sau đặt mục tiêu về đích: chạy chậm hơn ~10% ở nửa đầu, tập 6–8 tuần xuống dốc kỹ thuật, ăn đều từ giờ đầu.",
-    "Home race and the km 70 DNF: next time go ~10% slower early, add 6–8 weeks of technical descents, fuel from hour one."
+    "Giải nhà, địa hình quen. Nếu chọn lại: 6–8 tuần tập xuống dốc kỹ thuật, ăn đều từ giờ đầu và giữ nhịp nửa đầu thật kiềm chế. Lịch 2027 chưa công bố.",
+    "Home race on familiar terrain: if you pick it again, add 6–8 weeks of technical descents, fuel from hour one, hold back early. 2027 dates not out yet."
    ],
    "travel": {
     "flight": {
@@ -3287,8 +3290,8 @@
     "Phí 2026: từ ~A$828 (ưu tiên) đến A$1.104 (đăng ký muộn)"
    ],
    "coach": [
-    "Đường mòn hẻo lánh và nhiều đoạn kỹ thuật. Để sau khi có 2 lần về đích 100K.",
-    "Remote and technical: after two 100K finishes."
+    "Đường mòn hẻo lánh và nhiều đoạn kỹ thuật. Để sau khi đã có vài giải ultra núi dài về đích tốt.",
+    "Remote and technical: after a few strong long mountain-ultra finishes."
    ],
    "travel": {
     "flight": {
@@ -3397,8 +3400,8 @@
     "Ngày 2027 chưa công bố — tính theo quy tắc, ghi “lịch dự kiến”"
    ],
    "coach": [
-    "Gió mạnh và dốc đá. Chọn 100K thay vì 100 dặm, sau khi có 2 lần về đích 100K.",
-    "Wind and rocky climbs: pick the 100K, after two 100K finishes."
+    "Gió mạnh và dốc đá. Để sau khi đã có vài giải ultra núi dài về đích tốt; chọn cự ly ngắn hơn 100 dặm.",
+    "Wind and rocky climbs: after a few strong mountain-ultra finishes, and pick a shorter distance than 100 miles."
    ],
    "travel": {
     "flight": {
@@ -3649,8 +3652,8 @@
     "Ngày 100K năm 2027: 24/4"
    ],
    "coach": [
-    "Nóng và lên xuống hẻm lặp lại, rất giống bài toán km 70 VMM. 22–25/4/2027 chỉ cách DLUT 4 tuần nên quá sát; hãy để 2028.",
-    "Heat plus repeated canyon climbs mirror VMM km 70; four weeks after DLUT is too close, so aim for 2028."
+    "Nóng và lên xuống hẻm lặp lại. 22–25/4/2027 chỉ cách DLUT 4 tuần nên quá sát; hãy để 2028.",
+    "Heat plus repeated canyon climbs; four weeks after DLUT is too close, so aim for 2028."
    ],
    "travel": {
     "flight": {
@@ -3691,8 +3694,8 @@
   "forward": 1
  },
  "form": {
-  "date": "2026-12-07",
-  "vi": "VO2max 56 · ngưỡng thực tế ~4:33–4:36/km, HR ~160 (4×3 km ngày 3/12, rep cuối 4:29) · FM ước tính ~3:27 · ~75–80 km/tuần (4 tuần: 59–77–83–76). Long run 29 km có 20 km ở 5:12/km, HR 148. Trail: DNF VMM 100K ở km 70 (9/2026). Mục tiêu gần: Hải Phòng 27/12 (sub-3:30), HCMC 17/1/2027 (3:25), DLUT 3/2027.",
-  "en": "VO2max 56 · real threshold ~4:33–4:36/km at HR ~160 · marathon estimate ~3:27 · ~75–80 km/week. Long run: 29 km incl. 20 km at 5:12/km, HR 148. Trail: VMM 100K DNF at km 70. Next: Hai Phong 27 Dec (sub-3:30), HCMC 17 Jan 2027 (3:25), DLUT Mar 2027."
+  "date": "2026-12-14",
+  "vi": "VO2max 56 · ngưỡng thực tế ~4:28/km, HR ~160–164 (4×3 km ngày 8/12: rep 4:32→4:27) · FM ước tính ~3:24–3:28 · ~80 km/tuần (4 tuần: 77–83–76–83). Long run 33,9 km ngày 13/12: 20 km ở 5:28 (HR 136) rồi 10 km ở 5:05 (HR 156), 3 km cuối ~5:00. Mục tiêu gần: Hải Phòng 27/12 (sub-3:30, 4:58/km), HCMC 17/1/2027 (3:25), DLUT 3/2027.",
+  "en": "VO2max 56 · real threshold ~4:28/km at HR ~160–164 (4×3 km on 8 Dec: 4:32→4:27) · marathon estimate ~3:24–3:28 · ~80 km/week (77–83–76–83). Long run 33.9 km on 13 Dec: 20 km at 5:28 (HR 136) then 10 km at 5:05 (HR 156). Next: Hai Phong 27 Dec (sub-3:30, 4:58/km), HCMC 17 Jan 2027 (3:25), DLUT Mar 2027."
  }
 }
