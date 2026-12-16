@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>anhducafc activities dashboard</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #f0f0f0; }
+    iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+    #loading {
+      position: fixed; inset: 0; display: grid; place-items: center;
+      font: 15px 'Segoe UI', Arial, sans-serif; color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">Đang tải dữ liệu Strava…</div>
+  <iframe credentialless
+    title="anhducafc activities dashboard"
+    onload="document.getElementById('loading').remove(); this.onload = null"
+    src="https://script.google.com/macros/s/AKfycbzHDg7v8V_XdnAnKVQgDGdHc5kXwxFt7L_uP16cywPXIg0MIepNqbmNYSiRqQRlb_1JJw/exec"></iframe>
+</body>
+</html>
